@@ -1,5 +1,4 @@
 {
-  "editor.lineNumbers": "relative",
   "editor.tabSize": 2,
   "editor.minimap.enabled": false,
   "editor.renderControlCharacters": false,
@@ -14,7 +13,6 @@
     "strings": true,
     "comments": true
   },
-  "breadcrumbs.enabled": false,
   "security.workspace.trust.untrustedFiles": "open",
   "keyboard.dispatch": "keyCode",
   "git.autofetch": true,
@@ -75,9 +73,6 @@
       "colors": "css"
     }
   ],
-  "workbench.colorCustomizations": {
-    "quickInputList.focusBackground": "#FFFFFF33",
-  },
   "cmake.pinnedCommands": [
     "workbench.action.tasks.configureTaskRunner",
     "workbench.action.tasks.runTask"
@@ -88,7 +83,7 @@
   "explorer.confirmDelete": false,
   "laravel-pint.enable": true,
   "git.suggestSmartCommit": false,
-  "workbench.activityBar.location": "top",
+  "workbench.activityBar.location": "bottom",
   "[php]": {
     "editor.defaultFormatter": "laravel.vscode-laravel"
   },
@@ -100,7 +95,7 @@
     "scminput": false,
     "php": false
   },
-  "workbench.colorTheme": "Dracula Pro (Buffy)",
+  "workbench.colorTheme": "Dracula Pro",
   "C_Cpp.intelliSenseEngine": "disabled",
   "C_Cpp.default.defines": [],
   "C_Cpp.default.macFrameworkPath": [],
@@ -123,8 +118,6 @@
   "chat.tools.urls.autoApprove": {
     "https://pub.dev": true
   },
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
   "chat.viewSessions.orientation": "stacked",
   "zig.zls.enabled": "on",
   "c-cpp-flylint.clang.enable": false,
@@ -132,6 +125,17 @@
   "c-cpp-flylint.flawfinder.enable": false,
   "c-cpp-flylint.lizard.enable": false,
   "chat.agentsControl.enabled": false,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "claudeCode.preferredLocation": "panel",
+  "chat.disableAIFeatures": true,
+  "workbench.editor.editorActionsLocation": "hidden",
+  "workbench.browser.showInTitleBar": false,
   "window.commandCenter": false,
-  "workbench.layoutControl.enabled": false,
+  "workbench.statusBar.visible": true,
+  "claudeCode.hideOnboarding": true,
+  "redhat.telemetry.enabled": false,
+  "workbench.iconTheme": "vira-icons-anthracite",
+  "workbench.productIconTheme": "viraUIIcons",
+  "editor.fontSize": 13,
+  "clazy.executable": "/Users/raphael/.local/bin/clazy-standalone",
 }
