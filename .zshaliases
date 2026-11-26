@@ -25,3 +25,10 @@ alias dclogs="docker compose logs"
 alias ssh='env TERM=xterm-256color ssh'
 
 alias sail='./vendor/bin/sail'
+
+# bun completions
+[ -s "/Users/raphael/.bun/_bun" ] && source "/Users/raphael/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
