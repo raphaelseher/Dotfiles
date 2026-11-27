@@ -49,6 +49,18 @@
     }
   },
   "plugins": [
-    "@slkiser/opencode-quota"
+    "@slkiser/opencode-quota",
+    {
+      "package": "opencode-acp-provider",
+      "options": {
+        "servers": [
+          {
+            "id": "vibe",
+            "name": "Mistral Vibe (ACP)",
+            "command": ["/Users/raphael/.local/bin/vibe-acp"]
+          }
+        ]
+      }
+    }
   ]
 }
